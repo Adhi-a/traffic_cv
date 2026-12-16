@@ -1,0 +1,69 @@
+{
+  "input_video": "vehicle_tracking\\input\\clip_720p_10fps.mp4",
+  "output_video": "C:\\Job\\Traffic openCV\\vehicle_tracking\\output\\tracked_output.mp4",
+  "clips_dir": "C:\\Job\\Traffic openCV\\vehicle_tracking\\output\\clips",
+  "clip_duration_sec": 10.0,
+  "num_clips": 4,
+  "resolution": "1280x720",
+  "video_fps": 10.0,
+  "frames_processed": 395,
+  "total_detections": 478,
+  "total_unique_tentative_tracks": 41,
+  "total_confirmed_moving_vehicles_across_clips": 27,
+  "total_wall_time_sec": 221.0,
+  "end_to_end_fps": 1.79,
+  "inference_plus_tracking_fps": 1.9,
+  "device": "cpu",
+  "hardware": "CPU",
+  "detector_model": "yolo11s.pt",
+  "per_clip_results": [
+    {
+      "clip_index": 1,
+      "input_clip": "C:\\Job\\Traffic openCV\\vehicle_tracking\\output\\clips\\input_clip_01.mp4",
+      "output_clip": "C:\\Job\\Traffic openCV\\vehicle_tracking\\output\\clips\\tracked_clip_01.mp4",
+      "frames": 100,
+      "detections": 148,
+      "confirmed_moving_vehicles": 8,
+      "unique_tentative_tracks": 11,
+      "wall_time_sec": 30.34,
+      "compute_time_sec": 27.82,
+      "fps": 3.3
+    },
+    {
+      "clip_index": 2,
+      "input_clip": "C:\\Job\\Traffic openCV\\vehicle_tracking\\output\\clips\\input_clip_02.mp4",
+      "output_clip": "C:\\Job\\Traffic openCV\\vehicle_tracking\\output\\clips\\tracked_clip_02.mp4",
+      "frames": 100,
+      "detections": 37,
+      "confirmed_moving_vehicles": 2,
+      "unique_tentative_tracks": 4,
+      "wall_time_sec": 31.23,
+      "compute_time_sec": 28.76,
+      "fps": 3.2
+    },
+    {
+      "clip_index": 3,
+      "input_clip": "C:\\Job\\Traffic openCV\\vehicle_tracking\\output\\clips\\input_clip_03.mp4",
+      "output_clip": "C:\\Job\\Traffic openCV\\vehicle_tracking\\output\\clips\\tracked_clip_03.mp4",
+      "frames": 100,
+      "detections": 66,
+      "confirmed_moving_vehicles": 6,
+      "unique_tentative_tracks": 8,
+      "wall_time_sec": 29.89,
+      "compute_time_sec": 27.39,
+      "fps": 3.35
+    },
+    {
+      "clip_index": 4,
+      "input_clip": "C:\\Job\\Traffic openCV\\vehicle_tracking\\output\\clips\\input_clip_04.mp4",
+      "output_clip": "C:\\Job\\Traffic openCV\\vehicle_tracking\\output\\clips\\tracked_clip_04.mp4",
+      "frames": 95,
+      "detections": 227,
+      "confirmed_moving_vehicles": 11,
+      "unique_tentative_tracks": 18,
+      "wall_time_sec": 129.47,
+      "compute_time_sec": 124.47,
+      "fps": 0.73
+    }
+  ]
+}

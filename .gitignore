@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large raw/generated media artifacts
+source.mp4
+vehicle_tracking/input/
+vehicle_tracking/output/*.mp4
+vehicle_tracking/output/clips/
+vehicle_tracking/models/.ultralytics/
